@@ -33,7 +33,7 @@ See [raahi/README.md](raahi/README.md) for the page list, the full demo script a
 
 ```
 Raahi/
-├── PRD.md          # Product requirements document (v2.0)
+├── docs/PRD.md     # Product requirements document (v2.0)
 └── raahi/          # Next.js app
     ├── app/        # Pages and API routes
     ├── components/ # Passenger, driver, operator and map UI
@@ -42,7 +42,7 @@ Raahi/
 
 ## Documentation
 
-The [Product Requirements Document](PRD.md) covers the vision, user journeys, Women-Only policy, pricing, state machines, data model and MVP plan.
+The [Product Requirements Document](docs/PRD.md) covers the vision, user journeys, Women-Only policy, pricing, state machines, data model and MVP plan.
 
 ## Author
 
